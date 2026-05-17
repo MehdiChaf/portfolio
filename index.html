@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>My Portfolio | Web Developer</title>
+  <meta name="description" content="Personal portfolio of a web developer showcasing projects, skills, and contact information.">
+
+  <!-- CSS (external file) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <nav role="navigation" aria-label="Main navigation">
+      <h1>My Portfolio</h1>
+      <ul>
+        <li><a href="#about-me">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- About Me Section -->
+    <section id="about-me">
+      <h2>About Me</h2>
+      <p>
+        Hello! I'm a passionate web developer who enjoys creating clean, accessible, and user-friendly websites.
+        I focus on writing semantic HTML, modern CSS, and building responsive layouts.
+      </p>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article>
+        <figure>
+          <img src="project1.jpg" alt="Screenshot of Project 1 website layout">
+          <figcaption>Project 1: Portfolio Website</figcaption>
+        </figure>
+        <p>A personal portfolio website built using HTML, CSS, and JavaScript.</p>
+      </article>
+
+      <article>
+        <figure>
+          <img src="project2.jpg" alt="Screenshot of Project 2 app interface">
+          <figcaption>Project 2: Task Manager App</figcaption>
+        </figure>
+        <p>A simple task manager application to organize daily activities.</p>
+      </article>
+
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5 & Semantic Markup</li>
+        <li>CSS3 & Responsive Design</li>
+        <li>JavaScript (ES6+)</li>
+        <li>Git & GitHub</li>
+        <li>Accessibility (WCAG basics)</li>
+      </ul>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+
+      <form action="#" method="post">
+        <div>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
